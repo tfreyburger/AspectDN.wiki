@@ -1,7 +1,5 @@
 Welcome to the AspectDN wiki!
 
-# Introduction
-
 **AspectDN** (Aspect DotNet) is an Aspect Oriented Programming application targeting software
 developed with Microsoft’s . Net framework. Countless publication and books describe concepts and
 use cases of the AOP paradigm, we can only encourage you to read them.
