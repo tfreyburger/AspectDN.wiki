@@ -12,6 +12,7 @@ To achieve this, you have at your disposal a language derived from C#5 in order 
 advices and pointcuts. These items are precompiled and these AspectDN precompiled files are used
 to weave advises in target assemblies at the location you have defined.
 
-![image](https://user-images.githubusercontent.com/80349691/230316013-ead39d5c-d6e8-4687-872b-c4435f45569f.png)
+![aspectdn process 50](https://user-images.githubusercontent.com/80349691/230591363-b4c91189-8de3-4a32-99ad-004d327e0a81.png)
+
 
 You can be familiarized with by doing the first tutorial.
