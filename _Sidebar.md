@@ -4,4 +4,4 @@
 <br>[What does AspectDN](https://github.com/tfreyburger/aspectDN/wiki/What-does-it-do)</br>
 <br>[AOP: technical aspects but not only](https://github.com/tfreyburger/aspectDN/wiki/AOP-:-technical-aspects-but-not-only)
 <br>[Tutorial](https://github.com/tfreyburger/aspectDN/wiki/Tutorials)
-* [Tutorial 01 : add logging in an exsiting application](https://github.com/tfreyburger/aspectDN/wiki/Tutorial-1-:-Add-functionnalies-to-log-an-application)
+* [Tutorial 01 : add logging in an exsiting application](https://github.com/tfreyburger/aspectDN/wiki/Tutorial-1-:-Add-logging--to-an-.net-application)
