@@ -1,4 +1,4 @@
-The AOP paradigm is not a substitute for object oriented but a complementary means. In all the literature I have been able to find, this paradigm is more or less focused on the technical aspects of an application and less on functional requirements or in the context of software reuse.
+The AOP paradigm is not a substitute for object oriented but a complementary means. In all the literature We have been able to find, this paradigm is more or less focused on the technical aspects of an application and less on functional requirements or in the context of software reuse.
 
 Why talk about software reuse?
 When you are a software publisher, your application is intended for targets. For example, an ERP supplier has developed its ERP system for specific business domains. The larger the number of domains, the more the software can be sold. An application can schematically be projected on two axes: the vertical axis which identifies the functionalities covered for a defined domain and the horizontal axis representing the different domains that the software could addresses.
