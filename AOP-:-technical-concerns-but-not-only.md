@@ -18,4 +18,4 @@ The facts we have stated here are also to be taken into account if one is in a m
 
 But why talking about it here. Simply because AspectDN was designed to be able to customize an application without altering the base application and allowing reuse by:
 •	By gluing certain components or other external applications with our application.
-•	Customizing the application according to specific needs (see tutorial 02)
+•	Customizing the application according to specific needs ( <a href="https://github.com/tfreyburger/aspectDN/wiki/Tutorial-2-:-add-new-functionalities-to-an-existing-.net-application" title="Tutorial 02">Add new functionalities to an existing .net application</a> )
