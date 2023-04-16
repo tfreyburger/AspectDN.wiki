@@ -2,7 +2,7 @@
 # AspectDN
 <br>[Home](https://github.com/tfreyburger/aspectDN/wiki/home)</br>
 <br>[What does AspectDN](https://github.com/tfreyburger/aspectDN/wiki/What-does-it-do)</br>
-<br>[AOP: technical aspects but not only](https://github.com/tfreyburger/aspectDN/wiki/AOP-:-technical-concerns-but-not-only)
+<br>[AOP: technical concerns but not only](https://github.com/tfreyburger/aspectDN/wiki/AOP-:-technical-concerns-but-not-only)
 <br>[Tutorial](https://github.com/tfreyburger/aspectDN/wiki/Tutorials)
 <br>-&nbsp;&nbsp;[Tutorial 01 : add logging to an existing application](https://github.com/tfreyburger/aspectDN/wiki/Tutorial-1-:-Add-logging--to-an-.net-application)
 <br>-&nbsp;&nbsp;[Tutorial 02 : add new functionalities to an existing .net application](
