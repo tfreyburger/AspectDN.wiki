@@ -7,4 +7,8 @@
 <br>-&nbsp;&nbsp;[Tutorial 01 : add logging to an existing application](https://github.com/tfreyburger/aspectDN/wiki/Tutorial-1-:-Add-logging--to-an-.net-application)
 <br>-&nbsp;&nbsp;[Tutorial 02 : add new functionalities to an existing .net application](
 https://github.com/tfreyburger/aspectDN/wiki/Tutorial-2-:-add-new-functionalities-to-an-existing-.net-application)
+<br>-&nbsp;&nbsp;[Tutorial 03 : extend .net application with persistence](
+https://github.com/tfreyburger/AspectDN/wiki/Tutorial-03-:-Extend-.net-application-with-persistence)
 <br>[Documentation](https://github.com/tfreyburger/aspectDN/wiki/Documentation)</br>
+
+
